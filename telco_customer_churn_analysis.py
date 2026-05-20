@@ -7,6 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1Mh_G7QyXLp9MA8F2XmY_46Ifes1C9zbs
 """
 
+import utils.session
 from google.colab import files
 uploaded = files.upload()
 
